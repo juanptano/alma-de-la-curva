@@ -1,4 +1,4 @@
-const CACHE_NAME = "alma-de-la-curva-v1";
+const CACHE_NAME = "alma-de-la-curva-v2";
 const APP_ROOT = "/alma-de-la-curva/";
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll([
