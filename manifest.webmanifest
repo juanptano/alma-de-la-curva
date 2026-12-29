@@ -1,0 +1,17 @@
+{
+  "name": "Alma-de-la-curva",
+  "short_name": "Alma-de-la-curva",
+  "start_url": "/alma-de-la-curva/",
+  "scope": "/alma-de-la-curva/",
+  "display": "standalone",
+  "background_color": "#f7f3eb",
+  "theme_color": "#f7f3eb",
+  "icons": [
+    {
+      "src": "/alma-de-la-curva/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
